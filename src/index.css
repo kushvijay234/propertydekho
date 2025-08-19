@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+    --color-primary: #1877f2;
+}
+
+@layer base {
+    body {
+        background-color: white;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .container {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+    .maincolor {
+        color: var(--color-primary);
+    }
+    .bgmain{
+        background-color: var(--color-primary);
+    }
+}
